@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <!-- MODIFICACIÓN [Samuel Parada]: Añadido idioma español y metadatos completos - 5/12/2025 -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio de Samuel Parada - Desarrollador Full Stack"
+    />
+    <title>Samuel Parada - Portfolio</title>
+
+    <!-- MODIFICACIÓN [Samuel Parada]: Añadidas librerías externas para animaciones e iconos - 5/12/2025 -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;400;600&family=Share+Tech&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- MODIFICACIÓN [Samuel Parada]: Video de fondo cambiado a un gif para performance- 5/12/2025 -->
+    <img
+      src="images/wallpaper.gif"
+      alt="Fondo animado del portfolio"
+      class="back-vid"
+    />
+
+    <!-- MODIFICACIÓN [Samuel Parada]: Estructura principal reorganizada con IDs para navegación - 5/12/2025 -->
+    <section class="main-section">
+      <nav>
+        <h1 data-aos="zoom-in" data-aos-duration="1000">
+          <!-- MODIFICACIÓN [Samuel Parada]: Color de letra cambiado a azul- 5/12/2025 -->
+          <span style="color: #162465">Sam</span>uelParada
+        </h1>
+        <!-- MODIFICACIÓN [Samuel Parada]: Menú de navegación con enlaces internos - 5/12/2025 -->
+        <ul>
+          <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+            <a class="active" href="#home">Inicio</a>
+          </li>
+          <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+            <a href="#about">Sobre Mí</a>
+          </li>
+          <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+            <a href="#projects">Proyectos</a>
+          </li>
+          <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+            <a href="#skills">Habilidades</a>
+          </li>
+          <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">
+            <a href="#contact">Contacto</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- MODIFICACIÓN [Samuel Parada]: Sección Hero con contenido personalizado - 5/12/2025 -->
+      <div class="hero" id="home">
+        <div class="hero-info">
+          <h1
+            data-aos="fade-right"
+            data-aos-duration="1000"
+            data-aos-delay="700"
+          >
+            Hola, soy Samuel Parada
+          </h1>
+          <h2
+            data-aos="fade-left"
+            data-aos-duration="1000"
+            data-aos-delay="900"
+          >
+            Desarrollador Full Stack
+          </h2>
+          <p
+            data-aos="flip-down"
+            data-aos-duration="1000"
+            data-aos-delay="1000"
+          >
+            Apasionado por la creación de soluciones digitales innovadoras. Me
+            especializo en desarrollo web moderno, aplicaciones responsive y
+            experiencias de usuario excepcionales. Transformo ideas en realidad
+            digital.
+          </p>
+          <div class="Buttons">
+            <!-- MODIFICACIÓN [Samuel Parada]: Botones con enlaces reales y texto en español - 7/12/2025 -->
+            <button
+              class="btn"
+              data-aos="zoom-in-right"
+              data-aos-duration="1000"
+              data-aos-delay="1100"
+              onclick="window.location.href='#contact'"
+            >
+              Contrátame
+            </button>
+            <ul class="ul-icons">
+              <li>
+                <a
+                  href="https://github.com/Samuel94762"
+                  data-aos="fade-up"
+                  data-aos-duration="1000"
+                  data-aos-delay="1200"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><i class="bx bxl-github"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="https://x.com/SamuelParada17?t=xExOscCzGQ1U7SCTEPcVFQ&s=09"
+                  data-aos="fade-up"
+                  data-aos-duration="1000"
+                  data-aos-delay="1300"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><i class="bx bxl-twitter"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="https://youtube.com/@samuelparadaquiroga5147?si=L1zahh5BS-Vgr9cA"
+                  data-aos="fade-up"
+                  data-aos-duration="1000"
+                  data-aos-delay="1400"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><i class="bx bxl-youtube"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="https://www.facebook.com/share/1CKyqkMnRP/"
+                  data-aos="fade-up"
+                  data-aos-duration="1000"
+                  data-aos-delay="1500"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><i class="bx bxl-facebook-circle"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero-img" data-aos="zoom-in-left" data-aos-duration="2500">
+          <img
+            src="images/Samuel.png"
+            alt="Samuel Parada - Desarrollador Full Stack"
+          />
+        </div>
+      </div>
+
+      <!-- MODIFICACIÓN [Samuel Parada]: Sección de estadísticas actualizada - 7/12/2025 -->
+      <div class="info-sec">
+        <div
+          class="info-card"
+          data-aos="fade-in"
+          data-aos-duration="1000"
+          data-aos-delay="1600"
+        >
+          <h1>2+</h1>
+          <p>
+            Años de <br />
+            Experiencia
+          </p>
+        </div>
+        <div
+          class="info-card"
+          data-aos="fade-in"
+          data-aos-duration="1000"
+          data-aos-delay="1700"
+        >
+          <h1>15+</h1>
+          <p>
+            Habilidades <br />
+            Técnicas
+          </p>
+        </div>
+        <div
+          class="info-card"
+          data-aos="fade-in"
+          data-aos-duration="1000"
+          data-aos-delay="1800"
+        >
+          <h1>12+</h1>
+          <p>
+            Proyectos <br />
+            Completados
+          </p>
+        </div>
+        <div
+          class="info-card"
+          data-aos="fade-in"
+          data-aos-duration="1000"
+          data-aos-delay="1900"
+        >
+          <h1>5+</h1>
+          <p>
+            Clientes <br />
+            Satisfechos
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODIFICACIÓN [Samuel Parada]: Sección "Sobre Mí" añadida - 5/12/2025 -->
+    <section
+      class="about-section"
+      id="about"
+      data-aos="fade-up"
+      data-aos-duration="1000"
+    >
+      <div class="container">
+        <h2 class="section-title">Sobre Mí</h2>
+        <div class="about-content">
+          <div
+            class="about-image"
+            data-aos="fade-right"
+            data-aos-duration="1000"
+          >
+            <!-- MODIFICACIÓN [Samuel Parada]: SImagen de desarrollador cambiada a mi foto personal- 5/12/2025 -->
+            <img src="images/Samuel2.jpg" alt="Samuel Parada" />
+          </div>
+          <div class="about-text" data-aos="fade-left" data-aos-duration="1000">
+            <h3>Desarrollador Apasionado & Solucionador de Problemas</h3>
+            <p>
+              ¡Hola! Soy Samuel Parada, un desarrollador dedicado con más de 4
+              años de experiencia creando soluciones digitales. Me especializo
+              en construir sitios web y aplicaciones responsive, amigables con
+              el usuario que ofrecen experiencias excepcionales.
+            </p>
+            <p>
+              Mi viaje en el desarrollo web comenzó con la curiosidad sobre cómo
+              funcionan los sitios web, y ha evolucionado en una pasión por
+              crear soluciones innovadoras que resuelven problemas del mundo
+              real. Me encanta aprender nuevas tecnologías y mantenerme
+              actualizado con las últimas tendencias.
+            </p>
+            <div class="about-info">
+              <div class="info-item">
+                <strong>Nombre:</strong> Samuel Parada
+              </div>
+              <div class="info-item">
+                <strong>Email:</strong> paradasamuel479@gmail.com
+              </div>
+              <div class="info-item">
+                <strong>Teléfono:</strong> +591 78500410
+              </div>
+              <div class="info-item">
+                <strong>Disponibilidad:</strong> Abierto a Proyectos
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODIFICACIÓN [Samuel Parada]: Sección "Proyectos" añadida, con proyectos personales - 5/12/2025 -->
+    <section
+      class="projects-section"
+      id="projects"
+      data-aos="fade-up"
+      data-aos-duration="1000"
+    >
+      <div class="container">
+        <h2 class="section-title">Mis Proyectos</h2>
+        <div class="projects-grid">
+          <div
+            class="project-card"
+            data-aos="flip-left"
+            data-aos-duration="1000"
+          >
+            <div class="project-image">
+              <img src="images/bike_store.png" alt="Plataforma E-commerce" />
+            </div>
+            <div class="project-info">
+              <h3>Tienda en línea Bike Store</h3>
+              <p>
+                Plataforma de compras en línea con todas las funciones,
+                integración de pagos y panel de administración para la empresa
+                "Bike Store".
+              </p>
+              <div class="project-tech">
+                <span>PHP</span>
+                <span>HTML/CSS/JS</span>
+                <span>MySQL</span>
+                <a
+                  href="https://github.com/Samuel94762/bike_store_tw1"
+                  target="_blank"
+                  >ver proyecto</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="project-card"
+            data-aos="flip-left"
+            data-aos-duration="1000"
+            data-aos-delay="200"
+          >
+            <div class="project-image">
+              <img
+                src="images/potion.jpg"
+                alt="Dashboard de Análisis de Datos"
+              />
+            </div>
+            <div class="project-info">
+              <h3>Plataforma de cursos en línea</h3>
+              <p>
+                Plataforma de cursos en línea "Potion Digital", con todas las
+                funcionalidades de suscripción, creación de cursos y panel de
+                administrador.
+              </p>
+              <div class="project-tech">
+                <span>PHP Laravel</span>
+                <span>Blade</span>
+                <span>MariaDB</span>
+                <a
+                  href="https://github.com/Samuel94762/ProyectoUPDSADM"
+                  target="_blank"
+                  >ver proyecto</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="project-card"
+            data-aos="flip-left"
+            data-aos-duration="1000"
+            data-aos-delay="400"
+          >
+            <div class="project-image">
+              <img src="images/scsc.jpg" alt="App de Fitness Móvil" />
+            </div>
+            <div class="project-info">
+              <h3>
+                App de cotizaciones y administración de servicios técnicos
+              </h3>
+              <p>
+                Aplicación web de administracion, cotizaciones e inventario para
+                servicio técnico de equipos computacionales
+              </p>
+              <div class="project-tech">
+                <span>React Native</span>
+                <span>FastAPI py</span>
+                <span>MySQL</span>
+                <a href="https://github.com/Samuel94762" target="_blank"
+                  >ver proyecto</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODIFICACIÓN [Samuel Parada]: Sección "Habilidades" añadida - 5/12/2025 -->
+    <section
+      class="skills-section"
+      id="skills"
+      data-aos="fade-up"
+      data-aos-duration="1000"
+    >
+      <div class="container">
+        <h2 class="section-title">Mis Habilidades</h2>
+        <div class="skills-container">
+          <div
+            class="skills-category"
+            data-aos="fade-right"
+            data-aos-duration="1000"
+          >
+            <h3><i class="bx bx-code-alt"></i> Desarrollo Frontend</h3>
+            <div class="skill-item">
+              <span>HTML/CSS</span>
+              <div class="skill-bar">
+                <div class="skill-level" style="width: 95%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span>JavaScript</span>
+              <div class="skill-bar">
+                <div class="skill-level" style="width: 90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span>React</span>
+              <div class="skill-bar">
+                <div class="skill-level" style="width: 88%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="skills-category"
+            data-aos="fade-left"
+            data-aos-duration="1000"
+            data-aos-delay="200"
+          >
+            <h3><i class="bx bx-server"></i> Desarrollo Backend</h3>
+            <div class="skill-item">
+              <span>Python</span>
+              <div class="skill-bar">
+                <div class="skill-level" style="width: 85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span>PHP</span>
+              <div class="skill-bar">
+                <div class="skill-level" style="width: 80%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span>MongoDB</span>
+              <div class="skill-bar">
+                <div class="skill-level" style="width: 86%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span>MySQL</span>
+              <div class="skill-bar">
+                <div class="skill-level" style="width: 83%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="skills-category"
+            data-aos="fade-up"
+            data-aos-duration="1000"
+            data-aos-delay="400"
+          >
+            <h3><i class="bx bx-cog"></i> Herramientas & Tecnologías</h3>
+            <div class="tools-list">
+              <span><i class="bx bxl-git"></i> Git</span>
+              <span><i class="bx bxl-figma"></i> Figma</span>
+              <span><i class="bx bxl-docker"></i> Docker</span>
+              <span><i class="bx bxl-firebase"></i> Firebase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODIFICACIÓN [Samuel Parada]: Sección "Contacto" añadida - 7/12/2025 -->
+    <section
+      class="contact-section"
+      id="contact"
+      data-aos="fade-up"
+      data-aos-duration="1000"
+    >
+      <div class="container">
+        <h2 class="section-title">Contáctame</h2>
+        <div class="contact-container">
+          <div
+            class="contact-info"
+            data-aos="fade-right"
+            data-aos-duration="1000"
+          >
+            <h3>¡Trabajemos Juntos!</h3>
+            <p>
+              ¿Tienes un proyecto en mente? Me encantaría escucharlo. Envíame un
+              mensaje y creemos algo increíble juntos.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <i class="bx bx-envelope"></i>
+                <div>
+                  <h4>Email</h4>
+                  <p>paradasamuel479@gmail.com</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <i class="bx bx-phone"></i>
+                <div>
+                  <h4>Teléfono</h4>
+                  <p>+591 78500410</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <i class="bx bx-map"></i>
+                <div>
+                  <h4>Ubicación</h4>
+                  <p>Bolivia</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/Samuel94762"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><i class="bx bxl-github"></i
+              ></a>
+              <a
+                href="https://x.com/SamuelParada17?t=xExOscCzGQ1U7SCTEPcVFQ&s=09"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><i class="bx bxl-twitter"></i
+              ></a>
+              <a
+                href="https://bo.linkedin.com/in/samuel-parada-quiroga-b8b850269"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><i class="bx bxl-linkedin"></i
+              ></a>
+              <a
+                href="https://discord.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><i class="bx bxl-discord-alt"></i
+              ></a>
+            </div>
+          </div>
+
+          <form
+            class="contact-form"
+            data-aos="fade-left"
+            data-aos-duration="1000"
+            data-aos-delay="200"
+          >
+            <div class="form-group">
+              <input type="text" placeholder="Tu Nombre" required />
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Tu Email" required />
+            </div>
+            <div class="form-group">
+              <input type="text" placeholder="Asunto" required />
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Tu Mensaje" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn">Enviar Mensaje</button>
+          </form>
+        </div>
+      </div>
+      <div></div>
+    </section>
+    <!-- MODIFICACIÓN [Samuel Parada]: Créditos - 7/12/2025 -->
+    <div style="text-align: center; margin-bottom: 20px">
+      <p>
+        Portfolio modificado por Samuel Parada |
+        <a
+          href="https://github.com/ritesh-0309/Projects/tree/main/portfolio-websites/transparent-portfolio"
+          target="_blank"
+          style="color: #4a90e2; text-decoration: none"
+        >
+          Basado en el proyecto de ritesh-0309
+        </a>
+      </p>
+    </div>
+
+    <!-- MODIFICACIÓN [Samuel Parada]: Scripts movidos a archivo externo - 5/12/2025 -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
